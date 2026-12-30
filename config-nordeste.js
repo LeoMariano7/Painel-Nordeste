@@ -3,5 +3,5 @@ window.CONFIG = {
   // Endereço do App da Web gerado no Google Apps Script (termina em /exec)
   API_URL: 'https://script.google.com/macros/s/AKfycbwe0iZCEluHlLvUz-EazrfVuoOn8IDB_6omcW30G6ViBphya78p52QTOrIzn3bapP60Aw/exec',
   // Configuração do Firebase
-  FIREBASE: { apiKey: 'AIzaSyCm•••••••••••••••••••••••••••••••' },
+  FIREBASE: { apiKey: 'AIzaSyCm3VizGIwF9BJHgs7LCrZRKsuHrIjy060' },
 };
